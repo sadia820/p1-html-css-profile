@@ -332,3 +332,93 @@ dd {
   border-radius: 999px;    /* pill shape */
   font-size: 0.9rem;
 }
+
+/* ==========================================================
+   feature/projects-grid
+   ADD everything below at the END of your style.css
+   ========================================================== */
+
+/* ===== PART 2: commit "style: lay out project cards with CSS grid" ===== */
+
+#projects {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#projects h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.section-intro {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.section-intro a {
+  color: var(--primary);
+}
+
+/* CSS GRID: rows AND columns (2D layout) */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);  /* 3 equal columns; fr = fraction of free space */
+  gap: 1.5rem;                            /* space between rows and columns */
+}
+
+/* this one card takes 2 of the 3 columns */
+.project-card.featured {
+  grid-column: span 2;
+}
+
+/* ===== PART 3: commit "style: add card shadows and hover effect" ===== */
+
+.project-card {
+  background-color: var(--white);
+  border-radius: 12px;
+  overflow: hidden;                              /* keeps the image inside rounded corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);    /* x  y  blur  colour */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);                   /* lift the card up */
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.project-card img {
+  display: block;          /* removes the small gap under inline images */
+  width: 100%;
+  height: 200px;
+  object-fit: cover;       /* fills the box without stretching */
+}
+
+.project-card figcaption {
+  padding: 1rem 1.25rem 1.5rem;   /* top | left+right | bottom */
+}
+
+.project-card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.highlight {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.project-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.project-links a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.project-links a:hover {
+  text-decoration: underline;
+}
