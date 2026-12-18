@@ -422,3 +422,81 @@ dd {
 .project-links a:hover {
   text-decoration: underline;
 }
+
+/* ==========================================================
+   feature/timetable
+   ADD everything below at the END of your style.css
+   ========================================================== */
+
+/* ===== PART 2: commit "style: add basic table styles" ===== */
+
+#timetable {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#timetable h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* lets the table scroll sideways on small screens */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.timetable {
+  width: 100%;
+  border-collapse: collapse;   /* merges double borders into one line */
+  background-color: var(--white);
+}
+
+.timetable th,
+.timetable td {
+  border: 1px solid #dddddd;
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+.timetable caption {
+  caption-side: bottom;        /* move caption under the table */
+  color: #636e72;
+  font-size: 0.9rem;
+  padding-top: 0.75rem;
+}
+
+/* ===== PART 3: commit "style: add zebra rows and header colours" ===== */
+
+.timetable thead th {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+/* row headings (the days) */
+.timetable tbody th {
+  background-color: var(--light);
+  font-weight: 600;
+}
+
+/* zebra stripes: every EVEN row in tbody */
+.timetable tbody tr:nth-child(even) {
+  background-color: #f1f0ff;
+}
+
+.timetable tbody tr:hover {
+  background-color: #ffeaa7;
+}
+
+/* attribute selector: any td that HAS a colspan attribute */
+.timetable td[colspan] {
+  text-align: center;
+  font-style: italic;
+}
+
+.timetable tfoot th,
+.timetable tfoot td {
+  background-color: var(--dark);
+  color: var(--white);
+  font-weight: 700;
+}
