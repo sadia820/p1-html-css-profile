@@ -98,7 +98,73 @@
       </p>
     </section>
 
-        <section id="projects"><h2>Projects</h2></section>
+        <!--
+  feature/projects-grid
+  In index.html, REPLACE this one line inside <main>:
+      <section id="projects"><h2>Projects</h2></section>
+  with everything below.
+  (Images come from placehold.co, so you don't need image files.)
+-->
+
+    <!-- ===== PART 1: commit "feat: add projects section with figure cards" ===== -->
+    <section id="projects">
+      <h2>My Projects</h2>
+      <p class="section-intro">
+        Small projects I built while learning. All the code is on
+        <a href="https://github.com/sadia820" target="_blank" rel="noopener noreferrer">GitHub</a>.
+      </p>
+
+      <div class="projects-grid">
+
+        <!-- featured card: will span 2 grid columns -->
+        <figure class="project-card featured">
+          <img src="https://placehold.co/800x400/6c5ce7/ffffff?text=Profile+Site" alt="Preview of my profile website">
+          <figcaption>
+            <h3>Profile Site</h3>
+            <p>My personal website built with <span class="highlight">HTML &amp; CSS</span> only.</p>
+            <div class="project-links">
+              <a href="#">Live demo</a>
+              <a href="https://github.com/sadia820/p1-html-css-profile">Code</a>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img src="https://placehold.co/600x400/00b894/ffffff?text=Landing+Page" alt="Preview of a product landing page">
+          <figcaption>
+            <h3>Landing Page</h3>
+            <p>A product page styled with <span class="highlight">Tailwind CSS</span>.</p>
+            <div class="project-links">
+              <a href="#">Coming soon</a>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img src="https://placehold.co/600x400/e17055/ffffff?text=Restaurant" alt="Preview of a restaurant website">
+          <figcaption>
+            <h3>Restaurant Site</h3>
+            <p>A restaurant website built with <span class="highlight">Bootstrap</span>.</p>
+            <div class="project-links">
+              <a href="#">Coming soon</a>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="project-card">
+          <img src="https://placehold.co/600x400/0984e3/ffffff?text=To-do+App" alt="Preview of a to-do list app">
+          <figcaption>
+            <h3>To-do App</h3>
+            <p>My first app with <span class="highlight">JavaScript</span>.</p>
+            <div class="project-links">
+              <a href="#">Coming soon</a>
+            </div>
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
       </main>
 
       <!-- Footer -->
