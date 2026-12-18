@@ -568,3 +568,114 @@ dd {
   text-align: center;
   margin-top: 0.75rem;
 }
+
+/* ==========================================================
+   BRANCH 8: style/effects
+   1) In index.html, ADD this line right ABOVE <footer class="site-footer">:
+        <a href="#home" class="back-to-top" aria-label="Back to top">&uarr;</a>
+   2) In style.css, find the "Temporary: tall sections" rule and DELETE
+      the line   min-height: 100vh;   (keep the padding line)
+   3) ADD everything below at the END of style.css
+   Commit: "style: add positioning, pseudo-elements and animations"
+   ========================================================== */
+
+/* Smooth scrolling for #links, and stop the sticky header covering headings */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+/* z-index: keep the sticky header ABOVE everything that scrolls under it */
+.site-header {
+  z-index: 50;
+}
+
+/* position: relative (parent) + absolute (child) */
+.project-card {
+  position: relative;          /* becomes the reference box for the badge */
+}
+
+/* ::before adds content BEFORE the element's own content, using only CSS */
+.project-card.featured::before {
+  content: "Featured";
+  position: absolute;          /* placed relative to .project-card */
+  top: 1rem;
+  left: 1rem;
+  z-index: 1;                  /* sits above the image */
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* ::after draws a small line under every section heading except the hero */
+section:not(.hero) h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 0.5rem auto 0;
+  background-color: var(--primary);
+  border-radius: 2px;
+}
+
+/* position: fixed stays in the same spot on the screen, even when scrolling */
+.back-to-top {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 100;
+  width: 3rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--primary);
+  color: var(--white);
+  font-size: 1.25rem;
+  text-decoration: none;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.back-to-top:hover {
+  transform: scale(1.1);
+}
+
+/* @keyframes defines an animation; "animation" plays it */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* name | duration | timing | delay | fill-mode */
+.hero-text {
+  animation: fadeUp 0.8s ease-out;
+}
+
+.hero-img {
+  animation: fadeUp 0.8s ease-out 0.3s both;
+}
+
+.hero-img:hover {
+  animation: float 2s ease-in-out infinite;
+}
