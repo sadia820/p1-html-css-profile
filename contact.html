@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Sadia">
+  <title>Contact | Sadia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== PART 1: commit "feat: add contact page with form" ===== -->
+
+  <!-- Same navbar as index.html, but links point back to index.html -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">Sadia<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="contact.html" class="btn">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact-page">
+    <h1>Contact Me</h1>
+    <p class="form-intro">Fill in the form and I will get back to you. Fields with <span class="req">*</span> are required.</p>
+
+    <!-- action = where data is sent, method = how (GET or POST) -->
+    <form class="contact-form" action="#" method="post">
+
+      <!-- fieldset groups related fields, legend is its title -->
+      <fieldset>
+        <legend>Your details</legend>
+
+        <!-- label "for" must match the input "id" -->
+        <label for="name">Full name <span class="req">*</span></label>
+        <input type="text" id="name" name="name" placeholder="e.g. Ayesha Khan" required minlength="3">
+
+        <label for="email">Email <span class="req">*</span></label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="password">Password (just for practice)</label>
+        <input type="password" id="password" name="password" minlength="6">
+
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" min="10" max="100">
+
+        <label for="date">Preferred meeting date</label>
+        <input type="date" id="date" name="date">
+      </fieldset>
+
+      <fieldset>
+        <legend>Your message</legend>
+
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option value="">-- Choose a topic --</option>
+          <option value="project">Project idea</option>
+          <option value="job">Job opportunity</option>
+          <option value="other">Something else</option>
+        </select>
+
+        <!-- Radio: same "name" = only ONE can be picked -->
+        <p class="group-label">How should I reply?</p>
+        <div class="choice-row">
+          <input type="radio" id="reply-email" name="reply" value="email" checked>
+          <label for="reply-email">Email</label>
+
+          <input type="radio" id="reply-phone" name="reply" value="phone">
+          <label for="reply-phone">Phone</label>
+        </div>
+
+        <!-- Checkbox: pick as many as you like -->
+        <p class="group-label">Interested in</p>
+        <div class="choice-row">
+          <input type="checkbox" id="int-html" name="interests" value="html">
+          <label for="int-html">HTML/CSS</label>
+
+          <input type="checkbox" id="int-js" name="interests" value="js">
+          <label for="int-js">JavaScript</label>
+
+          <input type="checkbox" id="int-mern" name="interests" value="mern">
+          <label for="int-mern">MERN</label>
+        </div>
+
+        <label for="message">Message <span class="req">*</span></label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+        <label for="file">Attach a file (optional)</label>
+        <input type="file" id="file" name="file" accept=".pdf,.jpg,.png">
+      </fieldset>
+
+      <div class="form-buttons">
+        <button type="submit" class="btn">Send message</button>
+        <button type="reset" class="btn btn-outline">Clear form</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Sadia. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
