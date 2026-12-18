@@ -679,3 +679,76 @@ section:not(.hero) h2::after {
 .hero-img:hover {
   animation: float 2s ease-in-out infinite;
 }
+
+/* ==========================================================
+   BRANCH 9: feature/responsive
+   ADD everything below at the END of style.css
+   Commit: "feat: make layout responsive with media queries"
+   Test: F12 > click the phone/tablet icon (Toggle device toolbar)
+   ========================================================== */
+
+/* clamp(MIN, PREFERRED, MAX): font grows with screen width but stays in range */
+.hero h1 {
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+}
+
+/* ---------- Tablet: screens 900px wide or LESS ---------- */
+@media (max-width: 900px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-img {
+    width: 220px;
+    height: 220px;
+  }
+}
+
+/* ---------- Mobile: screens 600px wide or LESS ---------- */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+  }
+
+  .hero {
+    flex-direction: column-reverse;   /* photo on top, text below */
+    text-align: center;
+  }
+
+  .hero p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero .btn {
+    display: block;
+    margin: 0 0 0.75rem;
+    text-align: center;
+  }
+
+  .projects-grid,
+  .media-grid {
+    grid-template-columns: 1fr;       /* one column */
+  }
+
+  .project-card.featured {
+    grid-column: auto;                /* stop spanning 2 columns */
+  }
+
+  .timetable th,
+  .timetable td {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+  }
+}
