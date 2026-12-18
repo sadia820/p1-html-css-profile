@@ -500,3 +500,71 @@ dd {
   color: var(--white);
   font-weight: 700;
 }
+
+/* ==========================================================
+   feature/media
+   ADD everything below at the END of your style.css
+   ========================================================== */
+
+/* ===== PART 3: commit "style: make media responsive with aspect-ratio" ===== */
+
+#media {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#media h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.media-card {
+  background-color: var(--white);
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* the map takes the full width (both columns) */
+.map-card {
+  grid-column: 1 / -1;     /* from the first grid line to the last */
+}
+
+/* Responsive video: width follows the card, height keeps the 16:9 shape */
+.media-card video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;       /* fill the 16:9 box without stretching */
+  border-radius: 8px;
+  background-color: #000000;
+}
+
+.media-card audio {
+  display: block;
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.media-card iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;               /* iframes have a border by default */
+  border-radius: 8px;
+}
+
+.media-card figcaption {
+  color: #636e72;
+  font-size: 0.9rem;
+  text-align: center;
+  margin-top: 0.75rem;
+}

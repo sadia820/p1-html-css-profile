@@ -230,6 +230,56 @@
       </div>
     </section>
 
+    <!--
+  feature/media
+  In index.html, ADD this section right AFTER the closing </section> of #timetable
+  (still inside <main>, just above </main>).
+  The sample video and audio are free (CC0) files hosted by MDN.
+  If they don't load, put your own short .mp4 / .mp3 in a "media" folder and
+  change src to "media/your-file.mp4".
+-->
+
+    <!-- ===== PART 1: commit "feat: add video and audio" ===== -->
+    <section id="media">
+      <h2>Media Corner</h2>
+
+      <div class="media-grid">
+
+        <!-- VIDEO: controls = play/pause bar, muted + loop = autoplay-friendly -->
+        <figure class="media-card">
+          <video controls muted loop width="800" height="450"
+                 poster="https://placehold.co/800x450/2d3436/ffffff?text=Click+to+play">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" type="video/webm">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+            Sorry, your browser does not support the video tag.
+          </video>
+          <figcaption>Sample video (free CC0 clip from MDN)</figcaption>
+        </figure>
+
+        <!-- AUDIO -->
+        <figure class="media-card">
+          <audio controls>
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+            Sorry, your browser does not support the audio tag.
+          </audio>
+          <figcaption>Sample sound clip (free CC0 audio from MDN)</figcaption>
+        </figure>
+
+<!-- ===== PART 2: commit "feat: embed a map with iframe" ===== -->
+
+        <!-- IFRAME: shows another web page inside yours -->
+        <figure class="media-card map-card">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=60.8%2C23.6%2C77.8%2C37.1&amp;layer=mapnik"
+            title="Map of Pakistan"
+            loading="lazy">
+          </iframe>
+          <figcaption>An embedded map using iframe (OpenStreetMap)</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
       </main>
 
       <!-- Footer -->
