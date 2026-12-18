@@ -36,7 +36,68 @@
       </div>
       <img src="images/pro.jpg" alt="Portrait of Sadia smiling" class="hero-img" width="300" height="300">  
         </section>
-        <section id="skills"><h2>Skills</h2></section>
+        <!--
+  feature/skills-list
+  In index.html, REPLACE this one line inside <main>:
+      <section id="skills"><h2>Skills</h2></section>
+  with everything below.
+-->
+
+    <!-- ===== PART 1: commit "feat: add skills and education section" ===== -->
+    <section id="skills">
+      <h2>Skills &amp; Education</h2>
+
+      <div class="skills-wrapper">
+
+        <!-- Unordered list (ul) with a NESTED list inside -->
+        <article class="skill-card">
+          <h3>Frontend Skills</h3>
+          <ul class="skill-list">
+            <li>HTML5</li>
+            <li>CSS3
+              <ul>
+                <li>Flexbox</li>
+                <li>Grid</li>
+              </ul>
+            </li>
+            <li>Tailwind CSS</li>
+            <li>Bootstrap</li>
+          </ul>
+        </article>
+
+        <!-- Ordered list (ol): order matters -->
+        <article class="skill-card">
+          <h3>My Learning Path</h3>
+          <ol class="learning-path">
+            <li>HTML &amp; CSS</li>
+            <li>Git &amp; GitHub</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Node.js, Express &amp; MongoDB</li>
+          </ol>
+        </article>
+
+        <!-- aside + description list (dl, dt, dd) -->
+        <aside class="edu-card">
+          <h3>Education</h3>
+          <dl>
+            <dt>DigiSkills.pk</dt>
+            <dd>MERN Stack Development (2026)</dd>
+            <dt>Self-learning</dt>
+            <dd>Git, GitHub and open-source practice</dd>
+          </dl>
+        </aside>
+
+      </div>
+
+      <!-- span = inline element, used here as small tags -->
+      <p class="tags">
+        <span class="tag">Teamwork</span>
+        <span class="tag">Problem solving</span>
+        <span class="tag">Fast learner</span>
+      </p>
+    </section>
+
         <section id="projects"><h2>Projects</h2></section>
       </main>
 
