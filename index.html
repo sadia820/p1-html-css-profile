@@ -15,6 +15,7 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#timetable">Timetable</a></li>
                 <li><a href="contact.html" class="btn">Contact</a></li>
             </ul>
         </nav>
@@ -162,6 +163,70 @@
           </figcaption>
         </figure>
 
+      </div>
+    </section>
+    <!--
+  feature/timetable
+  1) In the navbar (<ul class="nav-links">), ADD this line before the Contact link:
+        <li><a href="#timetable">Timetable</a></li>
+  2) In index.html, ADD the section below right AFTER the closing </section>
+     of #projects (still inside <main>).
+-->
+
+    <!-- ===== PART 1: commit "feat: add weekly study timetable" ===== -->
+    <section id="timetable">
+      <h2>My Study Timetable</h2>
+
+      <div class="table-wrapper">
+        <table class="timetable">
+          <caption>My weekly study plan while learning MERN</caption>
+
+          <thead>
+            <tr>
+              <th scope="col">Day</th>
+              <th scope="col">Morning (9 to 11)</th>
+              <th scope="col">Afternoon (2 to 4)</th>
+              <th scope="col">Evening (8 to 9)</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <th scope="row">Monday</th>
+              <td>HTML</td>
+              <td>CSS</td>
+              <td>Git practice</td>
+            </tr>
+            <tr>
+              <th scope="row">Tuesday</th>
+              <td>CSS</td>
+              <td colspan="2">Project work</td>          <!-- takes 2 columns -->
+            </tr>
+            <tr>
+              <th scope="row">Wednesday</th>
+              <td>Tailwind</td>
+              <td>Bootstrap</td>
+              <td rowspan="2">Revision</td>              <!-- takes 2 rows -->
+            </tr>
+            <tr>
+              <th scope="row">Thursday</th>
+              <td>JavaScript</td>
+              <td>Project work</td>
+              <!-- no 3rd cell here: Wednesday's "Revision" fills it -->
+            </tr>
+            <tr>
+              <th scope="row">Friday</th>
+              <td colspan="3">Rest day</td>              <!-- takes 3 columns -->
+            </tr>
+          </tbody>
+
+          <tfoot>
+            <tr>
+              <th scope="row">Total</th>
+              <td colspan="3">About 15 hours a week</td>
+            </tr>
+          </tfoot>
+        </table>
       </div>
     </section>
 
