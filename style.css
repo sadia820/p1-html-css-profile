@@ -95,3 +95,135 @@ section {
     background-color: var(--dark);
     color: var(--white);
 }
+
+/* ==========================================================
+   feature/hero-about
+   ADD everything below at the END of your style.css
+   ========================================================== */
+
+/* ===== PART 3: commit "style: style hero and about sections" ===== */
+
+/* Element selector: targets every h1, h2, h3 */
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+/* ---------- Hero (class selectors) ---------- */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero-greeting {
+  color: var(--primary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Descendant selector: an h1 INSIDE .hero */
+.hero h1 {
+  font-size: 3.5rem;
+}
+
+.hero h2 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.hero em {
+  color: var(--primary);
+  font-style: normal;
+}
+
+.hero p {
+  max-width: 500px;
+  margin-bottom: 1.5rem;
+}
+
+.hero-img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--primary);
+}
+
+/* ---------- Reusable buttons ---------- */
+.btn {
+  display: inline-block;
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 0.75rem 1.5rem;
+  margin-right: 0.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* ---------- About (id selector) ---------- */
+#about {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+#about h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+#about h3 {
+  color: var(--primary);
+  margin-top: 1.5rem;
+}
+
+#about p {
+  margin-bottom: 1rem;
+}
+
+#about a {
+  color: var(--primary);
+}
+
+blockquote {
+  background-color: var(--white);
+  border-left: 4px solid var(--primary);
+  padding: 0.75rem 1rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+}
+
+cite {
+  display: block;
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+mark {
+  background-color: #ffeaa7;
+  padding: 0 0.25rem;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #dddddd;
+  margin: 2rem 0;
+}
