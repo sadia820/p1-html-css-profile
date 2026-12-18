@@ -227,3 +227,108 @@ hr {
   border-top: 1px solid #dddddd;
   margin: 2rem 0;
 }
+
+/* ==========================================================
+   feature/skills-list
+   ADD everything below at the END of your style.css
+   ========================================================== */
+
+/* ===== PART 2: commit "style: add box model card styles" ===== */
+
+#skills {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#skills h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.skills-wrapper {
+  display: flex;
+  flex-wrap: wrap;     /* cards move to the next line on small screens */
+  gap: 1.5rem;
+}
+
+/* BOX MODEL: content -> padding -> border -> margin */
+.skill-card,
+.edu-card {
+  flex: 1 1 280px;     /* grow, shrink, start at 280px wide */
+  background-color: var(--white);
+  padding: 1.5rem;                 /* space INSIDE the border */
+  border: 2px solid #e0e0e0;       /* the line around the box */
+  border-radius: 12px;             /* rounded corners */
+  margin: 0;                       /* space OUTSIDE the border */
+}
+
+/* Same specificity as above, but written later, so it wins (the cascade) */
+.edu-card {
+  border: 2px dashed var(--primary);
+}
+
+.skill-card h3,
+.edu-card h3 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+/* ===== PART 3: commit "style: style lists and tags" ===== */
+
+/* Our reset removed list padding, so we add it back */
+.skill-list,
+.learning-path {
+  padding-left: 1.25rem;
+}
+
+.skill-list {
+  list-style-type: square;
+}
+
+.skill-list ul {
+  list-style-type: circle;    /* nested list gets a different bullet */
+  padding-left: 1.25rem;
+}
+
+.learning-path {
+  list-style-type: decimal;   /* try: upper-roman, lower-alpha */
+}
+
+.skill-list li,
+.learning-path li {
+  margin-bottom: 0.5rem;
+}
+
+/* ::marker styles the bullet or number itself */
+.learning-path li::marker {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* Description list */
+dt {
+  font-weight: 700;
+  margin-top: 0.75rem;
+}
+
+dd {
+  color: #636e72;
+  margin-left: 1rem;
+}
+
+/* display: block vs inline vs inline-block */
+.tags {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.tag {
+  display: inline-block;   /* EXPERIMENT: change to inline, then block */
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 0.4rem 1rem;
+  margin: 0.25rem;
+  border-radius: 999px;    /* pill shape */
+  font-size: 0.9rem;
+}
